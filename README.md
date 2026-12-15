@@ -25,7 +25,8 @@ Python (pandas, NumPy, Matplotlib, Seaborn), Google Colab, Power BI
 - False alerts in the healthy phase: 0.1%.
 
 ## Dashboard
-![Dashboard](dashboard/dashboard_screenshot.png)
+<img width="752" height="428" alt="dashboard" src="https://github.com/user-attachments/assets/34912ca1-50ee-48bf-83c2-09092d3ed538" />
+
 
 ## Limitations
 - The alert threshold and the false alarm rate were both measured on the same training data (first 50 cycles as the healthy baseline), so the false alarm rate is likely optimistic. Next step: test the rule on test_FD001.
