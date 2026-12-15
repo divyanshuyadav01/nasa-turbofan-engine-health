@@ -25,7 +25,7 @@ Python (pandas, NumPy, Matplotlib, Seaborn), Google Colab, Power BI
 - False alerts in the healthy phase: 0.1%.
 
 ## Dashboard
-<img width="752" height="428" alt="dashboard" src="https://github.com/user-attachments/assets/34912ca1-50ee-48bf-83c2-09092d3ed538" />
+<img width="1920" height="1020" alt="dashboard" src="https://github.com/user-attachments/assets/79ef7770-1568-4166-b969-8ea575c07783" />
 
 
 ## Limitations
