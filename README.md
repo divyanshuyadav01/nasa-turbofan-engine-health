@@ -3,17 +3,17 @@
 Early-warning analysis and Power BI dashboard built on NASA's turbofan engine degradation data.
 
 ## Problem
-Engines in this dataset fail after very different lifespans (from [min] to [max] cycles), so fixed-schedule maintenance is either wasteful or late. Question: which sensors signal degradation early, and can a simple alert rule warn before failure?
+Engines in this dataset fail after very different lifespans (from 128 to 362 cycles), so fixed-schedule maintenance is either wasteful or late. Question: which sensors signal degradation early, and can a simple alert rule warn before failure?
 
 ## Dataset
-NASA C-MAPSS, FD001 subset (from Kaggle): 100 engines, [rows] sensor records, 21 sensors and 3 operating settings per cycle.
+NASA C-MAPSS, FD001 subset (from Kaggle): 100 engines, 20631 sensor records, 21 sensors and 3 operating settings per cycle.
 
 ## Tools
 Python (pandas, NumPy, Matplotlib, Seaborn), Google Colab, Power BI
 
 ## Approach
 1. Calculated Remaining Useful Life (RUL) for every engine.
-2. Removed [N] constant sensors ([list]).
+2. Removed 7 constant sensors (s1, s5, s6, s10, s16, s18, s19)
 3. Compared sensor averages in the first 50 cycles against the last 30 cycles before failure, and checked correlation with RUL.
 4. Smoothed s4, s11 and s15 with a 10-cycle rolling mean.
 5. Built an alert rule: threshold = healthy-phase mean + 2 standard deviations; alert when at least 2 of the 3 sensors exceed their threshold for 3 consecutive cycles (counted after cycle 50).
